@@ -238,7 +238,7 @@ Agentic-AI-RFP-Automation/
 No TED credentials, PostgreSQL server or Ollama model is required for the offline regression suite.
 
 ```bash
-git clone https://github.com/MahdiBenHalima/Agentic-AI-RFP-Automation.git
+git clone 
 cd Agentic-AI-RFP-Automation
 python -m venv .venv
 # Linux/macOS: source .venv/bin/activate
