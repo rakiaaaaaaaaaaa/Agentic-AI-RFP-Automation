@@ -10,7 +10,7 @@
 
 **An evidence-driven multi-agent AI system for public procurement intelligence, requirement analysis, capability matching, risk assessment and technical proposal drafting.**
 
-**Author:** Mahdi Ben Halima | Academic engineering project | ENET’Com — Cloud Computing
+
 
 [Architecture](#system-architecture) · [AI agents](#multi-agent-ai-engine) · [Hybrid RAG](#hybrid-retrieval-augmented-generation) · [Tool calling](#tool-enabled-research-agent) · [Quick start](#quick-start) · [Validation](#testing-and-validation)
 
